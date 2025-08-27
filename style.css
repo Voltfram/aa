@@ -1,0 +1,137 @@
+body{
+  background-color: #000000;
+}
+
+header {
+      background-color: #000000;
+      padding: 10px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #ccc;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover {
+      color: #f0b400;
+    }
+
+    .right-controls {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .search-box {
+      padding: 5px 10px;
+      border: none;
+      border-radius: 4px;
+      background: #2b2b2b;
+      color: #fff;
+    }
+
+    .lang-select {
+      background: #2b2b2b;
+      color: white;
+      border: none;
+      padding: 5px;
+      border-radius: 4px;
+    }
+
+
+    .hero {
+      background: url('./csgo\ 2.jpg') no-repeat center/cover;
+      height: 570px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero img {
+      width: 150px;
+    }
+
+
+    .updates {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .updates h2 {
+      margin-bottom: 20px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .slider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .slider img {
+      width: 220px;
+      border-radius: 6px;
+    }
+
+    .arrow {
+      font-size: 30px;
+      cursor: pointer;
+      user-select: none;
+      color: #fff;
+    }
+
+
+    .content {
+      background: #1B1E27;
+      margin: 20px auto;
+      max-width: 900px;
+      padding: 20px;
+      border-radius: 8px;
+      color: #FFFFFF;
+    }
+
+    .content h2 {
+      margin-bottom: 15px;
+    }
+
+    .content img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 15px;
+    }
+
+    .content p {
+      line-height: 1.6;
+      color: #BFBFBF;
+    }
+
+
+    footer {
+      background: #1a1a1a;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      }
+
+    footer a {
+      text-decoration: none;
+      color: #ccc;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      color: #f0b400;
+    }
